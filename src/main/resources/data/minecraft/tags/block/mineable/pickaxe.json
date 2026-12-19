@@ -1,0 +1,15 @@
+{
+  "values": [
+    "djmod:speaker",
+    "djmod:power_outlet",
+    "djmod:rack",
+    "djmod:dj_mixer_basic",
+    "djmod:dj_mixer_club",
+    "djmod:dj_mixer_pro",
+    "djmod:light_mixer_basic",
+    "djmod:light_mixer_pro",
+    "djmod:kassa",
+    "djmod:shop",
+    "djmod:lamp"
+  ]
+}

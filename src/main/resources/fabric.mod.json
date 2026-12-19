@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "djmod",
+  "version": "${version}",
+  "name": "DJ Mod",
+  "description": "DJ-mixers, speakers, racks, XLR- en stroomkabels, lichtshow-mixers en een kassa met winkel.",
+  "authors": ["Jij"],
+  "license": "All-Rights-Reserved",
+  "environment": "*",
+  "entrypoints": { "main": ["com.djmod.DjMod"] },
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~26.4",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}

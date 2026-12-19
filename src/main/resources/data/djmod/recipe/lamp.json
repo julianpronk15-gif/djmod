@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "minecraft:redstone_lamp",
+    "minecraft:glowstone_dust"
+  ],
+  "result": {
+    "id": "djmod:lamp",
+    "count": 1
+  }
+}

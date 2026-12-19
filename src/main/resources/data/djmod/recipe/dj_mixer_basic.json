@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "QRQ",
+    "IJI",
+    "III"
+  ],
+  "key": {
+    "Q": "minecraft:quartz",
+    "R": "minecraft:redstone",
+    "I": "minecraft:iron_ingot",
+    "J": "minecraft:jukebox"
+  },
+  "result": {
+    "id": "djmod:dj_mixer_basic",
+    "count": 1
+  }
+}

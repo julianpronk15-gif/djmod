@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "GRG",
+    "IDI",
+    "III"
+  ],
+  "key": {
+    "G": "minecraft:glowstone_dust",
+    "R": "minecraft:redstone",
+    "D": "minecraft:redstone_lamp",
+    "I": "minecraft:iron_ingot"
+  },
+  "result": {
+    "id": "djmod:light_mixer_basic",
+    "count": 1
+  }
+}

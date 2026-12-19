@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "minecraft:copper_ingot",
+    "minecraft:string",
+    "minecraft:orange_dye"
+  ],
+  "result": {
+    "id": "djmod:power_cable",
+    "count": 4
+  }
+}
