@@ -1,0 +1,2 @@
+Zet hier je eigen nummers: track_1.ogg, track_2.ogg, track_3.ogg (OGG Vorbis, mono geeft het beste afstandsgeluid).
+Pas BPM en lengte aan in ModSounds.java.

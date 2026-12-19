@@ -1,0 +1,26 @@
+{
+  "track_1": {
+    "sounds": [
+      {
+        "name": "djmod:music/track_1",
+        "stream": true
+      }
+    ]
+  },
+  "track_2": {
+    "sounds": [
+      {
+        "name": "djmod:music/track_2",
+        "stream": true
+      }
+    ]
+  },
+  "track_3": {
+    "sounds": [
+      {
+        "name": "djmod:music/track_3",
+        "stream": true
+      }
+    ]
+  }
+}

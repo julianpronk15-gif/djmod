@@ -1,0 +1,16 @@
+{
+  "block.djmod.speaker": "Speaker",
+  "block.djmod.lamp": "Discolamp",
+  "block.djmod.rack": "Rack",
+  "block.djmod.power_outlet": "Stroomkast",
+  "block.djmod.dj_mixer_basic": "DJ-mixer (Basic)",
+  "block.djmod.dj_mixer_club": "DJ-mixer (Club)",
+  "block.djmod.dj_mixer_pro": "DJ-mixer (Pro)",
+  "block.djmod.light_mixer_basic": "Lichtmixer (Basic)",
+  "block.djmod.light_mixer_pro": "Lichtmixer (Pro)",
+  "block.djmod.kassa": "Kassa",
+  "block.djmod.shop": "Winkel",
+  "item.djmod.coin": "Clubmunt",
+  "item.djmod.power_cable": "Stroomkabel",
+  "item.djmod.xlr_cable": "XLR-kabel"
+}
